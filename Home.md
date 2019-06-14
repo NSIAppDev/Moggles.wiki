@@ -3,7 +3,7 @@
 
 Feature flags are awesome, they help us separate the technical process (deploying a feature) from the business process (activating a feature).  What isn't awesome is having to redeploy code to activate a feature or modifying live code or a database value.  These steps a very technical and sometimes go against CI/CD principals.  There has to be a better way!
 
-Imagine you just nailed your client demo. They are all excited about this new feature, and they ask when it can go live.  Do you want to tell them "let me fire the code, do a new release" or "I need to modify a web.config file"?  What if you could just go to a website, click a couple of buttons and instantly your feature was activated, wouldn't that be better?  
+Imagine you just nailed your client demo. They are all excited about this new feature, and they ask when it can go live.  Do you want to tell them "let me fire the code, do a new release" or "I need to modify a web.config file"?  What if you could just go to a website, click a couple of buttons and instantly your feature was activated? Wouldn't that be better?  
 
 Moggles is just that solution.  We created a web interface, API and client package that can handle all of that (and more).
 ![Demo](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/MogglesDemo.GIF)
@@ -34,6 +34,6 @@ While the developers are likely the ones who will implement the feature flags, y
 * Direct control by QA/Testers
 
 ### Why did we do this?
-We needed to.  We easily lost track of which feature was supposed to be on in which environment, if was live yet, and whether it was approved by the client.  We tried web.config settings, or database settings, but we still had no visibility, and the people that needed to know the most, our BSAs, couldn't get that information directly.  We considered using an online feature toggle management service, but cost was prohibitive.  We looked for other projects to add to, but couldn't find any.  So, we wrote our own.  Now, we use Moggles everyday to manage over 15 internal applications across 5 environments.  Our team manages can easily manage over 100 feature toggles without dropping any balls.
+We needed to.  We easily lost track of which feature was supposed to be on in which environment, if was live yet, and whether it was approved by the client.  We tried web.config settings, or database settings, but we still had no visibility, and the people that needed to know the most, our BSAs, couldn't get that information directly.  We considered using an online feature toggle management service, but cost was prohibitive.  We looked for other projects to add to, but couldn't find any.  So, we wrote our own.  Now, we use Moggles every day to manage over 15 internal applications across 5 environments.  Our team manages can easily manage over 100 feature toggles without dropping any balls.
 
 We love open source, we use open source, but most of the code we write is proprietary, and can't be shared.  So, when we saw the opportunity in Moggles to give back to the community, we jumped at it.  We were inspired by other open source projects to write this project and we can only hope that this project will help and inspire someone else to go further.
