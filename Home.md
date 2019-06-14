@@ -6,7 +6,7 @@ Feature flags are awesome, they help us separate the technical process (deployin
 Imagine you just nailed your client demo. They are all excited about this new feature, and they ask when it can go live.  Do you want to tell them "let me fire the code, do a new release" or "I need to modify a web.config file"?  What if you could just go to a website, click a couple of buttons and instantly your feature was activated, wouldn't that be better?  
 
 Moggles is just that solution.  We created a web interface, API and client package that can handle all of that (and more).
-
+![Demo](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/MogglesDemo.GIF)
 ### What is it?
 Moggles comes in 2 parts, the server/web interface and the client package (available as nuget package).  Using our code, you setup your own private server and configure the Application, Environment and Features.  Next, install the nuget package in your .NET application (ASP.NET and .NET Core are both supported), register the service, and create a new class your feature (we think class based toggles are the best). Now you can control your feature from anywhere.
 
