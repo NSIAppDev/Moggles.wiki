@@ -8,7 +8,7 @@ Imagine you just nailed your client demo. They are all excited about this new fe
 Moggles is just that solution.  We created a web interface, API and client package that can handle all of that (and more).
 ![Demo](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/MogglesDemo.GIF)
 ### What is it?
-Moggles comes in 2 parts, the server/web interface and the client package (available as [NuGet package](https://www.nuget.org/packages/MogglesClient/)).  Using our code, you setup your own private server and configure the Application, Environment and Features.  Next, install the [NuGet package](https://www.nuget.org/packages/MogglesClient/) in your .NET application (ASP.NET and .NET Core are both supported), register the service, and create a new class your feature (we think class based toggles are the best). Now you can control your feature from anywhere.
+Moggles comes in 2 parts, the server/web interface and the client package (available as [NuGet package](https://www.nuget.org/packages/MogglesClient/)).  Using our code, you setup your own private server and configure the Application, Environment and Features.  Next, install the [NuGet package](https://www.nuget.org/packages/MogglesClient/) in your .NET application (ASP.NET and .NET Core are both supported), register the service, and create a new class for your feature (we think class based toggles are the best). Now you can control your feature from anywhere.
 
 ### How do I use it?
 If you are not familiar with Feature Toggles, you should [read up on them first](https://en.wikipedia.org/wiki/Feature_toggle).  Essentially, you wrap a feature, or some code, with an IF statement like `if Is<MyFeatureToggle>.Enabled`.  You then have control over that switch from the server website.
