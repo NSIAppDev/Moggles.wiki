@@ -1,1 +1,43 @@
-content coming
+## Setup  
+#### Running/Building the Application:     
+* Node.js needs to be installed.  
+* Run ```npm install``` from the project directory (where package.json is located).    
+* Run ```npm run dev-full``` from the project directory (where package.json is located).   
+* Add the [configuration keys](#Configuration-keys) in appsettings.json.
+    
+#### **Deploying the Application:**  
+The application needs to be deployed on a web server (for example [IIS](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-2.2)), built in ```Release``` mode.  
+
+#### **Configuration Keys**   
+ * Database connection string  
+   The application uses a Microsoft SQL Server database created with the Code First approach.
+   ```C#
+   "ConnectionStrings": {
+      "FeatureTogglesConnection": "Server=ServerName;Database=Moggles;Integrated Security=true;Application Name=Moggles"
+   }
+   ```  
+ * Messaging
+   ```C#
+   "Messaging": {
+      "UseMessaging": "true",
+      "Url": "rabbitmq://messageBusUrl",
+      "Username": "user",
+      "Password": "password",
+      "QueueName": "my_moggles_deploy_status_queue"
+   }
+   ```
+   If ```UseMessaging``` is set to false the messaging features will not be available.
+
+ * Application insights instrumentation key  
+   ```C#
+   "ApplicationInsights": {
+      "InstrumentationKey": "myInstrumentationKey"
+   }
+   ```  
+ * Custom roles  
+   The application uses by default windows authentication (**form based authentication is not implemented**) with role based authorization. This part can be removed by removing the ```ConfigureAuthServices``` method from ```Startup``` and the authorize policy from the ```HomeController```, resulting in anonymous authentication. 
+   ```C#
+   "CustomRoles": {
+      "Admins": "MY_DOMAIN\myAdminGroup"
+   }
+   ```
