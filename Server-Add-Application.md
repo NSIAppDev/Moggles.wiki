@@ -15,3 +15,6 @@ Your application should now look like this (using "MyApp" and "Dev" as inputs)
 ![FirstApplication](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/FirstApplication.PNG)
 
 If you have additional environments, you can [add them](Server-Add-Environment) or skip to adding your [Feature Toggles](Server-Add-Feature-Toggle)
+
+## Renaming/Deleting Application
+If you wish to modify the name or delete the application, then click the "pencil" icon next to the name in the dropdown for "Select Application", only the selected application will be editing.  If you change the name, you **MUST** update any client configuration as well.  Deleting the Application will delete all Environments and Feature Toggles associates with that Application, this can NOT be undone.
