@@ -3,4 +3,6 @@
    * [[Server Setup|Server-Setup]]
    * [[Getting Started|Server-Getting-Started]]
        * [[Adding Application|Server-Add-Application]]
+       * [[Adding Environment|Server-Add-Environment]]
+       * [[Adding Feature Toggle|Server-Add-Feature-Toggle]]
 * [[Client|Client]]
