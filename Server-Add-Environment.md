@@ -1,0 +1,17 @@
+## Adding Environment
+Once you have added an application, you can add additional environments.  There is no limit on the number of environments you have, however, the application was designed with between 1 and 10 environments in mind. An application can have multiple environments and each environment is unique to that application. A Feature Toggle can have a different status in different environments. 
+
+To add a new environment, use the Tools menu to select "Add New Environment", this will display the following
+
+![NewEnvironment](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/AddEnv.PNG)
+
+**Env Name:** Enter the value for your environment, such as "Dev", "QA", "UAT", "PROD".  You can use any value.  This value will also be used in the Client Setup.
+
+**Default toggle value:** (false) Select the default value you wish a new Feature Toggle to have in this environment.  For example, you may want all new features on Dev to be true (developer is working on them), but in Production to be false (you want to control the release of the feature)
+
+Once you have added the environment, it will prompt you for another until you close the modal.
+
+Your screen will now look like this, with your Environments displayed across the top, between the columns "Feature Toggle Name" and "Notes"
+![MultipleEnvironments](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/MultipleEnvs.PNG)
+
+## Modifying Environments
