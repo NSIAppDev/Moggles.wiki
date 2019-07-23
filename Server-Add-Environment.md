@@ -14,4 +14,6 @@ Once you have added the environment, it will prompt you for another until you cl
 Your screen will now look like this, with your Environments displayed across the top, between the columns "Feature Toggle Name" and "Notes"
 ![MultipleEnvironments](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/MultipleEnvs.PNG)
 
-## Modifying Environments
+## Modifying/Deleting Environments
+If you wish to modify the name or delete the environment, then click the "pencil" icon next to the name.
+At this time, there is no UI to change the order or default toggle value of the environment, this must be done in the database by modifying the "DeployEnvironments" table.
