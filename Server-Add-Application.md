@@ -11,3 +11,7 @@ This will bring you to the following form:
 **Default toggle value:** (false) Select the default value you wish a new Feature Toggle to have in this environment.  For example, you may want all new features on Dev to be true (developer is working on them), but in Production to be false (you want to control the release of the feature)
 
 When you have added  your application, close the modal window and refresh the application (TODO: improve UX)
+Your application should now look like this (using "MyApp" and "Dev" as inputs)
+![FirstApplication](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/FirstApplication.PNG)
+
+If you have additional environments, you can [add them](Server-Add-Environment) or skip to adding your [Feature Toggles](Server-Add-Feature-Toggle)
