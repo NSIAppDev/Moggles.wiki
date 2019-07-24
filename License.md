@@ -1,2 +1,2 @@
 ## License
-The project is licensed under the [GNU Affero General Public License v3.0](./LICENSE) 
+The project is licensed under the [GNU Affero General Public License v3.0](../blob/master/LICENSE) 
