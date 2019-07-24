@@ -12,10 +12,21 @@ Once you have added the Feature Toggle, it will prompt you for another until you
 ## Turning Feature Toggles On or Off
 To turn a Feature Toggle on or off, select the "pencil" icon to the left of the name, mark the desired environment to checked (on) or unchecked (off) and save.
 
-## Feature Toggle Dates and Status
-
 ## Editing a Feature Toggle
-TODO: Is Permanent, rename = change code
+To edit the details of a Feature Toggle, select the "pencil" icon to the left of the Toggle name.  
+**Name** - If you change the name of the Feature Toggle, you will need to update the class in your client code to match
+
+**Notes** - Modify the notes field
+
+**Is Permanent** - Mark this Toggle for long-term use.  This prevents the delete function, and adds a label on the grid. This is to help organize your Toggles, and is useful when you want to use Moggles to control features like "Show Away Message" rather than short-lived Toggles that are deleted after the code goes live.
+
+**Accepted by User** - Hides the Toggle from the main grid, but can be re-discovered by changing the default filters.
+
+## Feature Toggle Dates
+Additional metadata is captured with each Feature Toggle.  All Timestamps are displayed in UTC.
+* Created Date - The date/time the flag was created on the Server/UI. This is displayed on the grid (right most column)
+* Deployed - The date/time the client registered the class (see [Advanced Features](Server-Advanced-Features))
+* Last Updated - The last date/time that the value of the Toggle was change (from on to off, or off to on)
 
 ## Deleting a Feature Toggle
 To turn a Feature Toggle on or off, select the "trash" icon to the left of the name. Deleting the Feature Toggle will remove all history and status for all environments, this can NOT be undone.
