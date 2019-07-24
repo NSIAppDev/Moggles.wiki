@@ -7,6 +7,7 @@
    * Webpack ```npm install --save-dev webpack```
 * Clone respository
 * Run ```npm install``` from the project directory (where package.json is located).    
+* Create Database in SQL Server
 * Add the [configuration keys](#Configuration-keys) in appsettings.json.
 * Update the database with ```dotnet ef database update```
 * Run ```npm run dev-full``` from the project directory (where package.json is located).   
