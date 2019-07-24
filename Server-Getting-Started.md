@@ -5,9 +5,9 @@ Once you have the server configured, built and deployed, you can begin to use it
 
 In the upper right, you will find a "Tools" menu, clicking on this will give you options:
 * Reload Application Toggles
-* Add Feature Toggle
-* [Add New Application](Server-Add-Application)
-* Add New Environment
+* [Add Feature Toggle](Server-Feature-Toggle)
+* [Add New Application](Server-Application)
+* [Add New Environment](server-Environment)
 
 When setting up a new server, you will start by adding an Application, followed by additional Environments, followed by Feature Toggles.
 
