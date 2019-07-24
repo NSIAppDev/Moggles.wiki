@@ -1,5 +1,5 @@
 ## Adding an Application
-When you wish to add a new application to the server, using the Tools menu to select "Add New Application"
+When you wish to add a new application to the server, use the Tools menu to select "Add New Application"
 This will bring you to the following form:
 
 ![NewSetup](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/AddApplication.PNG)
@@ -18,3 +18,6 @@ If you have additional environments, you can [add them](Server-Add-Environment) 
 
 ## Renaming/Deleting Application
 If you wish to modify the name or delete the application, then click the "pencil" icon next to the name in the dropdown for "Select Application", only the selected application will be editing.  If you change the name, you **MUST** update any client configuration as well.  Deleting the Application will delete all Environments and Feature Toggles associates with that Application, this can NOT be undone.
+
+## Changing Applications
+A single server can support multiple applications.  To change applications, simply use the dropdown in the upper left of the UI near "Select Application".  Select the new application, and the grid will refresh.
