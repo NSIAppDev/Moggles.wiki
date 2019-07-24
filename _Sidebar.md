@@ -1,6 +1,6 @@
 * [[Overview|Home]]
 * [[Server|Server]]
-   * [[Server Setup|Server-Setup]]
+   * [[Setup|Server-Setup]]
    * [[Getting Started|Server-Getting-Started]]
    * [[Applications|Server-Add-Application]]
    * [[Environments|Server-Add-Environment]]
