@@ -5,4 +5,6 @@
        * [[Applications|Server-Add-Application]]
        * [[Environments|Server-Add-Environment]]
        * [[Feature Toggles|Server-Add-Feature-Toggle]]
+       * [[Advanced Features|Server-Advanced-Features]]
 * [[Client|Client]]
+* [[License|License]]
