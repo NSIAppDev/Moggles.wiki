@@ -35,7 +35,7 @@ To enable these features:
   } 
 ```
 
-The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique to eachother and unique per Moggle server deployment.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
+The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique to eachother and unique per Moggle server deployment. All the client that are using the same server should have the same queue name for `CacheRefreshQueue`.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
 
 ### Forced Cache Refresh
 By default, each client will cache the values of a feature toggle for 1 hour.  This time can be adjusted (in the client configuration).  We are using client caching to improve performance, and decrease network traffic.  If you would like to have the Feature Toggle change take effect immediately, you can either restart the client application, or send a message over the bus to have the client update.
