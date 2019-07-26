@@ -3,8 +3,7 @@ The advanced features of Moggles requires that message queuing (provided by Rabb
 To enable these features:
 1) Install and Configure a [RabbitMQ server](https://www.rabbitmq.com/configure.html)
 2) Create a user on RabbitMQ
-3) Create a Queue and give the user access
-4) Configure the Messaging section in appsettings.json on the server
+3) Configure the Messaging section in appsettings.json on the server
    ```C#
    "Messaging": {
       "UseMessaging": "true",
@@ -14,7 +13,7 @@ To enable these features:
       "QueueName": "my_moggles_deploy_status_queue"
    }
    ```
-5) Configure the Client to also use Messaging
+4) Configure the Client to also use Messaging
 * **.NET Framework web.config**
 ```C#
   <appSettings>
@@ -35,6 +34,9 @@ To enable these features:
     "CacheRefreshQueue": "my_cache_refresh_queue"
   } 
 ```
+
+The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique to eachother and unique per Moggle server deployment.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
+
 ### Forced Cache Refresh
 By default, each client will cache the values of a feature toggle for 1 hour.  This time can be adjusted (in the client configuration).  We are using client caching to improve performance, and decrease network traffic.  If you would like to have the Feature Toggle change take effect immediately, you can either restart the client application, or send a message over the bus to have the client update.
 
