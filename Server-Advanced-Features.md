@@ -35,7 +35,9 @@ To enable these features:
   } 
 ```
 
-The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique to eachother and unique per Moggle server deployment. All the clients that are using the same server can have the same queue name for `CacheRefreshQueue`.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
+The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique values. All the clients that are using the same server can have the same queue name for `CacheRefreshQueue`, but it is not requied.  The management of queued messages is handled by Message Type, and therefor the name is less significant.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
+
+While it is theoretically possible to run multiple Moggle server deployments against a single RabbitMQ server, it is not fully tested, and may have unpredictable results.  If you find yourself in this situation, please contact us, so that we can understand your Use Case, and help you find a solution.
 
 ### Forced Cache Refresh
 By default, each client will cache the values of a feature toggle for 1 hour.  This time can be adjusted (in the client configuration).  We are using client caching to improve performance, and decrease network traffic.  If you would like to have the Feature Toggle change take effect immediately, you can either restart the client application, or send a message over the bus to have the client update.
@@ -45,6 +47,8 @@ You can use this feature in two ways.  First, just change the value of a Feature
 
 Alternatively, you can use the Tools menu option of Force Cache Refresh, and select the environment of your choice.
 
+:heavy_exclamation_mark: There is a known limitation with scaling (likely with containers) where if multiple deployments of the client application are deployed with the same Environment name, and you Force a Cache Refresh, then only 1 client (whichever reads the message first) will actually update.  If you have a known scale (you deployed 2 clients), the suggested work around is to create 2 separate Environments on the server (ex: PROD1 and PROD2), and deploy the clients with their unique environment name. :heavy_exclamation_mark: 
+
 ### Feature Toggle/Code Availability
 If your application has multiple environments and is part of a CI/CD release pipeline, then it can sometimes be challenging to know if your code update, where you added the Feature Toggle class to the client application, is on any particular environment.  We have solved this by displaying a green background for that environment when we detect the Feature Toggle class for that environment.  Note, we are ONLY detecting the class, as opposed to it's use, or even proper use.
 
@@ -53,4 +57,6 @@ In our example, I have deployed my code to Dev, and therefor the background in t
 
 Additionally, if you click the "pencil" icon, you will again see the green/grey colors as well as details.
 You are able to see the date and time that the code FIRST reach the environment as "Deployed".  Since code is deployed many times, we only capture the first date.  The time is displayed in UTC.
+
 ![Deploy Status Details](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/DeployStatusDetails.PNG)
+
