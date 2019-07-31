@@ -22,7 +22,7 @@ While the developers are likely the ones who will implement the feature flags, y
 ### Use Cases
 * Generic Feature flag Management
    * Multiple Environments
-   * Multiple Servers
+   * Multiple Applications
 * Permanent Feature flags
    * Activate code during holidays 
    * Activate maintenance messages
