@@ -35,7 +35,7 @@ To enable these features:
   } 
 ```
 
-The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique values. All the clients that are using the same server can have the same queue name for `CacheRefreshQueue`, but it is not requied.  The management of queued messages is handled by Message Type, and therefor the name is less significant.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
+The queues of `my_moggles_deploy_status_queue` and `my_cache_refresh_queue` can be any value, as long as they are unique values. All the clients that are using the same server can have the same queue name for `CacheRefreshQueue`, but it is not required.  The management of queued messages is handled by Message Type, and therefor the name is less significant.  The server and client will automatically create the queues on RabbitMQ, so you don't need to create them manually.
 
 While it is theoretically possible to run multiple Moggle server deployments against a single RabbitMQ server, it is not fully tested, and may have unpredictable results.  If you find yourself in this situation, please contact us, so that we can understand your Use Case, and help you find a solution.
 
