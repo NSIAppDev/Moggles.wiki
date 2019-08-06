@@ -7,4 +7,6 @@
    * [[Feature Toggles|Server-Feature-Toggle]]
    * [[Advanced Features|Server-Advanced-Features]]
 * [[Client|Client]]
+* [[Roadmap|Roadmap]]
+* [[Credits|Credits]]
 * [[License|License]]
