@@ -1,5 +1,26 @@
 The advanced features of Moggles and MogglesClient requires that message queuing (provided by RabbitMQ and MassTransit) be enabled. To enable these features in MogglesClient, add the following keys in the application configuration file:
 
+* **.NET Framework web.config**
+```C#
+  <appSettings>
+    <add key="Moggles.UseMessaging" value = "true" />
+    <add key="Moggles.MessageBusUrl" value="rabbitmq://myMessageBusUrl" />
+    <add key="Moggles.MessageBusUser" value="user" />
+    <add key="Moggles.MessageBusPassword" value="password" />
+    <add key="Moggles.CacheRefreshQueue" value="my_cache_refresh_queue"/>
+  </appSettings>
+```
+* **.NET Core appsettings.json**
+```C#
+"Moggles": {
+    "UseMessaging": "true",
+    "MessageBusUrl": "rabbitmq://myMessageBusUrl",
+    "MessageBusUser": "user",
+    "MessageBusPassword": "password",
+    "CacheRefreshQueue": "my_cache_refresh_queue"
+  } 
+```
+
 #### Please read more about this features [here](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) first :smiley:.
 
 ## **Force cache refresh**
