@@ -34,7 +34,8 @@ The advanced features of Moggles and MogglesClient requires that message queuing
 ## **Show deployed feature toggles**
   
    * At application start, the client will search all assemblies for feature toggles and will publish a message containing the feature toggles found in the application. [Moggles](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) will receive the message and update the deployed status of the feature toggles. The published message contract can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/Messaging/EnvironmentDetector/RegisteredTogglesUpdate.cs) (*the namespace of the contract class will also have to match*). 
-   * A list of assemblies that can be ignored in the search can be provided (ex: EntityFramework, System, log4net).
+   * A list of assemblies that can be ignored in the search can be provided (ex: EntityFramework, System, log4net).   
+
      * **.NET Framework**  
             web.config
           ```C#
