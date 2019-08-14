@@ -1,1 +1,1 @@
-The client code released as a Nuget Package.
+The client code released as a [Nuget Package](https://www.nuget.org/packages/MogglesClient/).
