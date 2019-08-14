@@ -1,4 +1,4 @@
- Once the client has been installed in your application, the following **mandatory keys** have to be added in your application configuration file:  
+ Once the client has been installed in your application, the following **mandatory keys** have to be added in the application configuration file:  
    * The application name
    * The environment name
    * The API used in order to retrieve the feature toggles ([Moggles server](https://github.com/NSIAppDev/Moggles/wiki))
