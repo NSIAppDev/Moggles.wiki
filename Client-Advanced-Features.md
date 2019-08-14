@@ -1,6 +1,6 @@
 The advanced features of Moggles and MogglesClient requires that message queuing (provided by RabbitMQ and MassTransit) be enabled. To enable these features in MogglesClient, add the following keys in the application configuration file:
 
-* **.NET Framework**
+* **.NET Framework**  
    web.config
 ```C#
   <appSettings>
@@ -11,7 +11,7 @@ The advanced features of Moggles and MogglesClient requires that message queuing
     <add key="Moggles.CacheRefreshQueue" value="my_cache_refresh_queue"/>
   </appSettings>
 ```
-* **.NET Core**
+* **.NET Core**  
    appsettings.json
 ```C#
 "Moggles": {
