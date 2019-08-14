@@ -4,6 +4,8 @@
    * The API used in order to retrieve the feature toggles ([Moggles server](https://github.com/NSIAppDev/Moggles/wiki))
   
 ### **.NET Framework**
+
+web.config
 ```C#
   <appSettings>
     <!--REQUIRED KEYS-->
@@ -14,6 +16,9 @@
 ```
 
 ### **.NET Core**
+
+appsettings.json
+
 ```C#
 "Moggles": {
     //REQUIRED KEYS
