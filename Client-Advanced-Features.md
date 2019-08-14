@@ -1,0 +1,14 @@
+The advanced features of Moggles and MogglesClient requires that message queuing (provided by RabbitMQ and MassTransit) be enabled. To enable these features in MogglesClient, add the following keys in the application configuration file:
+
+#### Please read more about this features [here](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) first :smiley:.
+
+## **Force cache refresh**
+
+  * If the impact of a toggle needs to be visible prior to the new refresh time of the cache, a *force cache* event (triggered by [Moggles](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features)) can be handled by the client.   
+  * MogglesClient will read the message from the queue and based on the **Application** and **Environment** matched by the configuration keys provided it will refresh the feature toggles values from the application. The expected message contract can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/Messaging/RefreshCache/RefreshTogglesCache.cs) (*the namespace of the contract class will also have to match*).
+  * The cache will be refreshed as soon as the message is published and read from the queue.
+
+## **Show deployed feature toggles**
+  
+   * At application start, the client will search all assemblies for feature toggles and will publish a message containing the feature toggles found in the application. [Moggles](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) will receive the message and update the deployed status of the feature toggles. The published message contract can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/Messaging/EnvironmentDetector/RegisteredTogglesUpdate.cs) (*the namespace of the contract class will also have to match*). 
+   * A list of assemblies that can be ignored in the search can be provided (ex: EntityFramework, System, log4net).
