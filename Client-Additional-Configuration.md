@@ -1,4 +1,21 @@
-There are certain default values MogglesClient uses that can be configured:
+There are certain default values MogglesClient uses that can be configured.
+
+### **Caching time**
+
+The feature toggles are saved in the application cache and are **refreshed hourly**. The period of time in which the feature toggles are refreshed is configurable by adding a new key in the application configuration file.
+
+#### **.NET Framework**
+```C#
+<add key="Moggles.CachingTime" value="3600"/>
+```
+
+#### **.NET Core**
+```C#
+"Moggles": {
+    "CachingTime": "3600"
+} 
+```
+____________________________________
 
 ### API call timeout period
 
@@ -8,7 +25,7 @@ The value can be configured by adding a new key in the configuration file.
 
 #### **.NET Framework**
 ```C#
-<add key="Moggles.RequestTimeout" value="50"/>
+<add key="Moggles.RequestTimeout" value="30"/>
 ```
 
 #### **.NET Core**
@@ -17,3 +34,4 @@ The value can be configured by adding a new key in the configuration file.
     "RequestTimeout":  "30"
 } 
 ```
+
