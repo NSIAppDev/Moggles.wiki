@@ -10,6 +10,7 @@
    * [[Getting Started|Client-Getting-Started]]
    * [[Additional Configuration|Client-Additional-Configuration]]
    * [[Advanced Features|Client-Advanced-Features]]
+   * [[Logging|Client-Logging]]
    * [[Testing|Client-Testing]]
 * [[Roadmap|Roadmap]]
 * [[Credits|Credits]]
