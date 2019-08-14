@@ -1,6 +1,7 @@
 ### Get all feature toggles  
 
-In order to get the complete list of the cached feature toggles, ```Moggles.ConfigureAndStartClient()``` will also return the configured client instance that exposes the ```GetAllFeatureToggles()``` method.
+In order to get the complete list of the cached feature toggles, ```Moggles.ConfigureAndStartClient()``` will also return the configured client instance that exposes the ```GetAllFeatureToggles()``` method.  
+The class returned can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/PublicInterface/FeatureToggle.cs).
 
 For example the client instance may be registered and injected in your controller:  
 #### **.NET Framework**  
