@@ -6,7 +6,7 @@
    * [[Environments|Server-Environment]]
    * [[Feature Toggles|Server-Feature-Toggle]]
    * [[Advanced Features|Server-Advanced-Features]]
-* [[Client|Client]]
+* [[Client]]
    * [[Overview|Client-Overview]]
    * [[Getting Started|Client-Getting-Started]]
    * [[Additional Configuration|Client-Additional-Configuration]]
