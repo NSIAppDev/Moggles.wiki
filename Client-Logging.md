@@ -20,6 +20,6 @@ __________________________________
   
 Exceptions logged| Events logged
 --- | --- 
-The API call that retrieves the feature toggles fails | When the cache entries are successfully refreshed 
-When the FTs are not available (both cache entries are empty) | When a force cache refresh event was handled 
-When detecting the deployed feature toggles and one of the assemblies it searches in could not be loaded | 
+The API call that retrieves the Feature Toggles fails | When the cache entries are successfully refreshed 
+When the Feature Toggles are not available (both cache entries are empty) | When a force cache refresh event was handled 
+When detecting the deployed Feature Toggles and one of the assemblies it searches in could not be loaded | 
