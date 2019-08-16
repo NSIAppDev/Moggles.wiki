@@ -7,7 +7,6 @@
    * [[Feature Toggles|Server-Feature-Toggle]]
    * [[Advanced Features|Server-Advanced-Features]]
 * [[Client]]
-   * [[Overview|Client-Overview]]
    * [[Getting Started|Client-Getting-Started]]
    * [[Get all feature toggles|Client-Get-All-Feature-Toggles]]
    * [[Additional Configuration|Client-Additional-Configuration]]
