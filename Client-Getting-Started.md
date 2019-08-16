@@ -11,6 +11,8 @@ The [Environment Name](https://github.com/NSIAppDev/Moggles/wiki/Server-Environm
 The API Endpoint will be constructed as YourServerName and /api/FeatureToggles/getApplicationFeatureToggles
 The endpoint can work with http or https
 
+[Additional configuration](https://github.com/NSIAppDev/Moggles/wiki/Client-Additional-Configuration), such as timeouts, are also available.
+
 ### **.NET Framework**
 
 web.config
