@@ -33,7 +33,7 @@ The cache will be refreshed as soon as the message is published and read from th
 
 ## **Show deployed feature toggles**
   
-At application start, the client will search all assemblies for feature toggles and will publish a message containing the feature toggles found in the application. [Moggles](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) will receive the message and update the deployed status of the feature toggles. The published message contract can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/Messaging/EnvironmentDetector/RegisteredTogglesUpdate.cs) (*the namespace of the contract class will also have to match*).  
+At application start, the client will search all assemblies for feature toggles and will publish a message containing the feature toggles found in the application. [Moggles](https://github.com/NSIAppDev/Moggles/wiki/Server-Advanced-Features) will receive the message and update the deployed status of the feature toggles. The published message contract can be found [here](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/Messaging/EnvironmentDetector/RegisteredTogglesUpdate.cs) (*the namespace of the contract class will also have to match*).  If you find that startup is slow and your solution has many assemblies, you can improve performance by listed assemblies that can be skipped.
 
 A list of assemblies that can be ignored in the search can be provided (ex: EntityFramework, System, log4net).   
 
