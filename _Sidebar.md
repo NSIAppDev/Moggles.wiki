@@ -11,6 +11,7 @@
    * [[Additional Configuration|Client-Additional-Configuration]]
    * [[Advanced Features|Client-Advanced-Features]]
    * [[Get all feature toggles|Client-Get-All-Feature-Toggles]]
+   * [[Additional Uses|Client-Additional-Uses]]
    * [[Logging|Client-Logging]]
    * [[Testing|Client-Testing]]
 * [[Roadmap|Roadmap]]
