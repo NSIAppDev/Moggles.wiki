@@ -98,3 +98,5 @@ Assuming your SSIS package already had existing functionality setup, then create
 
 Once the constraint arrows are in place, select one of them, and in the properties window change "EvalOp" to "Expression".  Click off the constraint (this saves it), then select it again to edit the properties.  In the "Expression" field, use something like `@[User::TestFeatureToggle] == true` where the variable name is equal to the Feature Toggle variable you created earlier.  use the value of `true` or `false` depending on you want to the logic to flow.  Repeat this process for your second option, using the same variable name, but the opposite boolean value.  This will create branching logic in your SSIS Package.  Your end result will look something like this:
 ![Branching Flow](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/SSISTaskBranch2.PNG)
+
+An assumption is made that the inputs and outputs (contracts) will be the same for both options, but the internal logic, query or task details will be different.
