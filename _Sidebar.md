@@ -16,6 +16,7 @@
 * [[Other Clients]]
    * [[SQL]]
    * [[SSIS]]
+* [[ChangeLog|ChangeLog]]
 * [[Roadmap|Roadmap]]
 * [[Credits|Credits]]
 * [[License|License]]
