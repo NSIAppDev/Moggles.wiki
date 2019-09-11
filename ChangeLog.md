@@ -1,5 +1,25 @@
-#Change Log
+# Change Log
 
 ## Server
-
+- v1.2.1 **08/07/2019** Added ability to set "Permanent" flag when creating a Feature Toggle
+- v1.2.0 **07/10/2019** Added ability to Edit and Delete Applications and Environments
+   - On the main grid page, there is now an edit icon next to the Application and each environment.
+   - Clicking on the icon will allow you to rename or delete that item
+- v1.1.3 **06/11/2019** Added Historical Data
+   - When editing a Feature Toggle, you will now see dates shown for "Last Updated" and "Last Deployed"
+   - "Last Updated" is the date/time at which the Feature Toggle value was changed
+   - "Last Deployed" is the date/time at which the Feature Toggle was found in a scan 
+       - Requires advanced messaging features
+- v1.1.2 **06/03/2019** Added "Permanent" flag
+   - One possible use case for Feature Toggles is to control code, not just help deploy it
+   - Marking a Feature Flag as permanent will disable the delete (we don't want to accidentally delete) and show a label.    
+    - This is only to help with human management and is not required
+- v1.1.1 **05/23/2019** Fixed security issues (found by automated scans)
+- v1.1.0 **05/15/2019** Added Force Refresh Button 
+   - A typical use case was: change a Feature Toggle, then go into the menu and Force Refresh that Environment
+   - We have reduced the clicks necessary by displaying the changed environments in a notification above the grid
+   - Requires advanced messaging features
+- v1.0.1 **05/07/2019** Updated documentation (readme.md)
+- v1.0.0 **04/01/2019** Initial Release onto GitHub
+    
 ## Client
