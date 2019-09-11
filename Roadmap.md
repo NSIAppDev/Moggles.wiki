@@ -26,3 +26,5 @@ We have LOTS of ideas about where the application could go, but not enough time.
    * The client could be used without the server if we supported web.config, SQL or flat file
    * However, there are many other packages that do this better
 9) Support other types of logging (Log4Net) or make logging customizable.
+10) Upgrade to .NET Core 3.0
+11) Replace Vue with Blazor Server Side pages
