@@ -55,6 +55,9 @@ If your application has multiple environments and is part of a CI/CD release pip
 In our example, I have deployed my code to Dev, and therefor the background in the grid for the Dev checkbox is green, but QA and Prod remain grey, because the code has NOT been deployed.
 ![Deploy Status in Grid](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/DeployStatusGrid.PNG)
 
+In this example, we can see more complex interactions
+![Deploy Status in Grid](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/DeploymentPatterns.png)
+
 Additionally, if you click the "pencil" icon, you will again see the green/grey colors as well as details.
 You are able to see the date and time that the code FIRST reach the environment as "Deployed".  Since code is deployed many times, we only capture the first date.  The time is displayed in UTC.
 
