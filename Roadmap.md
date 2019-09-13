@@ -7,6 +7,7 @@ We have LOTS of ideas about where the application could go, but not enough time.
     * The user should not have to install the replacement technology, but it should be bundled/automatic with the codebase
 2) Authentication Model
     * Make authentication optional
+    * Allow for multiple groups to be listed
     * Add support for other models (forms, OAuth...)
 3) Support Generic Queues
    * We are currently strongly coupled to RabbitMQ
