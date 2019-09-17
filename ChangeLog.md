@@ -1,6 +1,12 @@
 # Change Log
 
 ## Server
+- v1.3.0 **Beta** Removed SQL Server Dependency and made api values case insensitive
+   - If you have a previous installation, you will need to convert your database
+      - To do this, visit /api/ConvertDb
+      - This will read the current data from SQL and write the files locally
+      - Once complete, you can delete the SQL database and remove the ConnectionString from appsettings
+   - Fixed some CSS issues
 - v1.2.1 **08/07/2019** Added ability to set "Permanent" flag when creating a Feature Toggle
 - v1.2.0 **07/10/2019** Added ability to Edit and Delete Applications and Environments
    - On the main grid page, there is now an edit icon next to the Application and each environment.
