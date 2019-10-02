@@ -29,6 +29,6 @@
 - v1.0.0 **04/01/2019** Initial Release onto GitHub
     
 ## Client
-- v1.0.2 **07/31/2019** Additional documentation updates based on wiki
+- v1.0.2 (Nuget 1.19.808.1) **07/31/2019** Additional documentation updates based on wiki
 - v1.0.1 **05/09/2019** Update documentation and code to make it cleaner
 - v1.0.0 **04/22/2019** Initial Release onto GitHub
