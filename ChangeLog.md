@@ -7,6 +7,8 @@
       - This will read the current data from SQL and write the files locally
       - Once complete, you can delete the SQL database and remove the ConnectionString from appsettings
    - Fixed some CSS issues
+   - Added ability to schedule a feature toggle change of value for a later date.
+      - This is currently limited to only creating a schedule, you can't edit or delete a schedule (or even see that it exists)
 - v1.2.1 **08/07/2019** Added ability to set "Permanent" flag when creating a Feature Toggle
 - v1.2.0 **07/10/2019** Added ability to Edit and Delete Applications and Environments
    - On the main grid page, there is now an edit icon next to the Application and each environment.
