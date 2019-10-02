@@ -1,11 +1,13 @@
 # Change Log
 
 ## Server
-- v1.3.0 **Beta** Removed SQL Server Dependency and made api values case insensitive
-   - If you have a previous installation, you will need to convert your database
+- v1.3.0 **Beta** Removed SQL Server Dependency and added first phase of scheduler
+   - Removed SQL Server Dependency, (replaced with NoDb JSON file storage)
+      - If you have a previous installation, you will need to convert your database
       - To do this, visit /api/ConvertDb
       - This will read the current data from SQL and write the files locally
       - Once complete, you can delete the SQL database and remove the ConnectionString from appsettings
+   - Made API values case insensitive (for application and environment)
    - Fixed some CSS issues
    - Added ability to schedule a feature toggle change of value for a later date.
       - This is currently limited to only creating a schedule, you can't edit or delete a schedule (or even see that it exists)
