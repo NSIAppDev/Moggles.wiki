@@ -29,3 +29,4 @@ We have LOTS of ideas about where the application could go, but not enough time.
 9) Support other types of logging (Log4Net) or make logging customizable.
 10) Upgrade to .NET Core 3.0
 11) Replace Vue with Blazor Server Side pages
+12) Add "work item" link, to link to AzureDevOps or Jira work item, this would be a first class field, as opposed to text within the notes.  Additionally, create an API to get details (toggle status of each environment) by work item.
