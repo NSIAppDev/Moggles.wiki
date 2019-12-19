@@ -10,7 +10,8 @@
    - Made API values case insensitive (for application and environment)
    - Fixed some CSS issues
    - Added ability to schedule a feature toggle change of value for a later date.
-      - This is currently limited to only creating a schedule, you can't edit or delete a schedule (or even see that it exists)
+      - Create multiple schedules
+      - Edit or delete existing schedules
    - Added AM/PM designation to date time stamp displays
    - Added "Last Updated by" to display the username (requires windows authentication)
    - Upgraded to .NET Core 3
