@@ -1,7 +1,7 @@
 # Change Log
 
 ## Server
-- v1.3.0 **Beta** Removed SQL Server Dependency and added first phase of scheduler
+- v1.3.0 Removed SQL Server Dependency and added first phase of scheduler
    - Removed SQL Server Dependency, (replaced with NoDb JSON file storage)
       - If you have a previous installation, you will need to convert your database
       - To do this, visit /api/ConvertDb
