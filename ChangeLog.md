@@ -1,6 +1,7 @@
 # Change Log
 
 ## Server
+- v1.3.1 **02/04/2020** Added a new field "Work Item Identifier" that can be used to link a feature toggle with a work ID, such as a PBI Number (AzureDevOps) or Issue ID (Jira).
 - v1.3.0 **01/27/2020** Removed SQL Server Dependency and added first phase of scheduler
    - Removed SQL Server Dependency, (replaced with NoDb JSON file storage)
       - If you have a previous installation, you will need to convert your database
@@ -15,10 +16,16 @@
    - Added AM/PM designation to date time stamp displays
    - Added "Last Updated by" to display the username (requires windows authentication)
    - Upgraded to .NET Core 3
+
+***
+
 - v1.2.1 **08/07/2019** Added ability to set "Permanent" flag when creating a Feature Toggle
 - v1.2.0 **07/10/2019** Added ability to Edit and Delete Applications and Environments
    - On the main grid page, there is now an edit icon next to the Application and each environment.
    - Clicking on the icon will allow you to rename or delete that item
+
+***
+
 - v1.1.3 **06/11/2019** Added Historical Data
    - When editing a Feature Toggle, you will now see dates shown for "Last Updated" and "Last Deployed"
    - "Last Updated" is the date/time at which the Feature Toggle value was changed
