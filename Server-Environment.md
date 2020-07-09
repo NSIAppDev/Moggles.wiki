@@ -16,6 +16,7 @@ Your screen will now look like this, with your Environments displayed across the
 
 ## Renaming/Deleting Environments
 If you wish to modify the name or delete the environment, then click the "pencil" icon next to the name.
-If you change the name, you **MUST** update any client configuration as well.  Deleting the Environment will remove all Feature Toggle status values (and metadata) for that Environment.  The Feature Toggles themselves will not be deleted.
+If you change the name, you **MUST** update any client configuration as well.  Deleting the Environment will remove all Feature Toggle status values (and metadata) for that Environment.  The Feature Toggles themselves will not be deleted. 
 
-At this time, there is no UI to change the display order or default toggle value of the environment, this must be done in the database by modifying the "DeployEnvironments" table, changing values for SortOrder and DefaultToggleValue.
+## Changing Environments Order
+If you wish to change the order that the environments are displayed in, then click the "pencil" icon next to the name of the environment you wish to move.  Use the links for "Move Left" and "Move Right" to arrange your environments.
