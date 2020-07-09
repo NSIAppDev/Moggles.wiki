@@ -19,4 +19,4 @@ If you wish to modify the name or delete the environment, then click the "pencil
 If you change the name, you **MUST** update any client configuration as well.  Deleting the Environment will remove all Feature Toggle status values (and metadata) for that Environment.  The Feature Toggles themselves will not be deleted. 
 
 ## Changing Environments Order
-If you wish to change the order that the environments are displayed in, then click the "pencil" icon next to the name of the environment you wish to move.  Use the links for "Move Left" and "Move Right" to arrange your environments.
+If you wish to change the order that the environments are displayed in, then click the "pencil" icon next to the name of the environment you wish to move.  Use the links for "Move Left" and "Move Right" to arrange your environments.  Click the link once, then click "Save".  Edit again and repeat to move multiple times.
