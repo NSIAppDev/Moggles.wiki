@@ -16,11 +16,15 @@ To turn a Feature Toggle on or off, select the "pencil" icon to the left of the 
 To edit the details of a Feature Toggle, select the "pencil" icon to the left of the Toggle name.  
 **Name** - If you change the name of the Feature Toggle, you will need to update the class in your client code to match
 
+**Work Item ID** - This is used to reference an external ID from an Agile work tracking program like AzureDevOps or JIRA
+
 **Notes** - Modify the notes field
 
 **Is Permanent** - Mark this Toggle for long-term use.  This prevents the delete function, and adds a label on the grid. This is to help organize your Toggles, and is useful when you want to use Moggles to control features like "Show Away Message" rather than short-lived Toggles that are deleted after the code goes live.
 
 **Accepted by User** - Hides the Toggle from the main grid, but can be re-discovered by changing the default filters.
+
+**Change Reason** - A brief note to describing why the value was toggled.  This is useful to track why a feature toggle was turned OFF.  This textarea will activate if a value is changed.  It can be made required from the [Environment setup](Server-Environment).  A list of previous change reasons will be displayed below, along with the username, date and environment.
 
 ## Feature Toggle Dates
 Additional metadata is captured with each Feature Toggle.  All Timestamps are displayed in UTC.
