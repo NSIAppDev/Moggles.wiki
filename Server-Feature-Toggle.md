@@ -33,4 +33,4 @@ Additional metadata is captured with each Feature Toggle.  All Timestamps are di
 * Last Updated - The last date/time that the value of the Toggle was change (from on to off, or off to on)
 
 ## Deleting a Feature Toggle
-To turn a Feature Toggle on or off, select the "trash" icon to the left of the name. Deleting the Feature Toggle will remove all history and status for all environments, this can NOT be undone.
+To turn a Feature Toggle on or off, select the "trash" icon to the left of the name. Deleting the Feature Toggle will remove all history and status for all environments, this can NOT be undone.  If a Feature Toggle is marked as Permanent, it can NOT be deleted, until the Permanent flag is first removed.
