@@ -7,7 +7,7 @@
    * Webpack ```npm install --save-dev webpack```
 * Clone respository
 * Run ```npm install``` from the project directory (where package.json is located).
-   * NOTE: by default, type ```cd Moggles`    
+   * NOTE: by default, type ```cd Moggles```   
 * Add the [configuration keys](#Configuration-keys) in appsettings.json.
 * Run ```npm run dev-full``` from the project directory (where package.json is located).   
 * Build for deployment or Run in Debug (F5)
