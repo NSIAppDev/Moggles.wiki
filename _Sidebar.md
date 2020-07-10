@@ -5,6 +5,7 @@
    * [[Applications|Server-Application]]
    * [[Environments|Server-Environment]]
    * [[Feature Toggles|Server-Feature-Toggle]]
+   * [[Feature Toggle Schedule|Server-Feature-Toggle-Schedule]]
    * [[Advanced Features|Server-Advanced-Features]]
 * [[Client]]
    * [[Getting Started|Client-Getting-Started]]
