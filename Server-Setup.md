@@ -56,3 +56,5 @@ The application needs to be deployed on a web server (for example [IIS](https://
 
 #### Troubleshooting  
 If ```InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found.``` exception is thrown when running the application: right click on Moggles project -> Properties -> Debug -> check 'Enable Windows Authentication'.  
+
+If you get npm errors, check the directory, the commandline MUST be in the directory that contains package.json.  You will likely need to type ```cd Moggles``` in a default install
