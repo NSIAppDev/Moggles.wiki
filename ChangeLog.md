@@ -1,6 +1,13 @@
 # Change Log
 
 ## Server
+- v1.3.3 **07/10/2020**
+    - Added "Changed" column, representing the most recent date that this Feature Toggle was changed in any environment
+    - Added better error messages
+    - Removed internal nuget package (to allow external building and running of tests)
+    - Added Spinners while loading
+    - Trimmed inputs (helps with copy/paste)
+    - Made "created" column sortable
 - v1.3.2 **05/13/2020** 
    - Allow re-ordering of environments (UI on edit environment)
    - Require a written reason when feature flag state changes for an environment (good for GoLive situations)
