@@ -11,6 +11,7 @@
 - v1.3.2 **05/13/2020** 
    - Allow re-ordering of environments (UI on edit environment)
    - Require a written reason when feature flag state changes for an environment (good for GoLive situations)
+   - Upgrade to .NET Core 3.1
 - v1.3.1 **02/04/2020** Added a new field "Work Item Identifier" that can be used to link a feature toggle with a work ID, such as a PBI Number (AzureDevOps) or Issue ID (Jira).
 - v1.3.0 **01/27/2020** Removed SQL Server Dependency and added first phase of scheduler
    - Removed SQL Server Dependency, (replaced with NoDb JSON file storage)
