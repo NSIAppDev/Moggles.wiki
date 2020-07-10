@@ -9,6 +9,7 @@ In the upper right, you will find a "Tools" menu, clicking on this will give you
 * [Add New Application](Server-Application)
 * [Add New Environment](server-Environment)
 * [Add New Feature Toggle Schedule](Server-Feature-Toggle-Schedule)
+* [Force Cache Refresh](Server-Advanced-Features#forced-cache-refresh)
 
 When setting up a new server, you will start by adding an Application, followed by additional Environments, followed by Feature Toggles.
 
