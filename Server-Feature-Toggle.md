@@ -14,6 +14,8 @@ To turn a Feature Toggle on or off, select the "pencil" icon to the left of the 
 
 ## Editing a Feature Toggle
 To edit the details of a Feature Toggle, select the "pencil" icon to the left of the Toggle name.  
+![EditToggle](https://raw.githubusercontent.com/NSIAppDev/Moggles/master/MogglesImages/DeployStatusDetails.PNG)
+
 **Name** - If you change the name of the Feature Toggle, you will need to update the class in your client code to match
 
 **Work Item ID** - This is used to reference an external ID from an Agile work tracking program like AzureDevOps or JIRA
