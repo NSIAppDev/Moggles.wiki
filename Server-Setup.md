@@ -58,3 +58,9 @@ The application needs to be deployed on a web server (for example [IIS](https://
 If ```InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found.``` exception is thrown when running the application: right click on Moggles project -> Properties -> Debug -> check 'Enable Windows Authentication'.  
 
 If you get npm errors, check the directory, the commandline MUST be in the directory that contains package.json.  You will likely need to type ```cd Moggles``` in a default install
+
+If you get ```node_sass``` errors in your console such as ```Error: ENOENT: no such file or directory, scandir [full path here]node_modules\node-sass\vendor```, then your OS node.js version and the node version inside Visual Studio, may not be the same. Try:
+- Installing latest node.js
+- Verifying versions (command line of ```node -v``` and inside Package Manager Console)
+- Running ```node .\node_modules\node-sass\scripts\install.js```
+- Running ```npm rebuild node-sass```
