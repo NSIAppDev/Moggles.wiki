@@ -28,7 +28,7 @@ When detecting the deployed Feature Toggles and one of the assemblies it searche
 ### Custom Logging
 
 If Application Insights is not an available option or you want to log to another location:
-* Provide an implementation for _IMogglesLoggingService_       
+* Provide an implementation for [IMogglesLoggingService](https://github.com/NSIAppDev/MogglesClient/blob/master/MogglesClient/PublicInterface/IMogglesLoggingService.cs)
 ```C# 
     public class CustomLoggingService : IMogglesLoggingService
     {
@@ -48,4 +48,7 @@ If Application Insights is not an available option or you want to log to another
         }
     }
 ```
-* Call overload of _ConfigureAndStartClient_: ``` Moggles.ConfigureAndStartClient(loggingService:new CustomLoggingService());```
+* Call overload of _ConfigureAndStartClient_:  
+```C# 
+Moggles.ConfigureAndStartClient(loggingService: new CustomLoggingService());
+```
