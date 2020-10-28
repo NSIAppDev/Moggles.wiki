@@ -24,6 +24,17 @@ This will:
 * Read and parse the JSON
 * Set any matching variables
 
+First, add a reference to `System.Web.Extensions`
+
+Then change the using statements to:
+```C#
+using System;
+using System.Net;
+using System.IO;
+using System.Web.Script.Serialization;
+```
+
+The replace the existing `Main()` with this and the following code
 ```C#
 public void Main()
 {
