@@ -7,6 +7,7 @@ Create Package Variables for:
 * FTBaseURL [String] (contains the Base URL)
 * FTURL [String]
      * This should have the expression as:  `@[User::FTBaseURL] + "/api/FeatureToggles/getApplicationFeatureToggles?Environment=" + @[User::FTEnvName] + "&applicationName=" + @[User::FTAppName]`
+**Note:** these are Case Sensitive
 
 Next, Create User Variables for each Feature Toggle that you wish to access in your code.  The name should match exactly. Each Variable should be setup as a Boolean.
 
