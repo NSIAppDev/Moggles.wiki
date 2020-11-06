@@ -48,7 +48,7 @@ The replace the existing `Main()` with this and the following code
         public void Main()
         {
             string wUrl = Dts.Variables["User::FTUrl"].Value.ToString();
-            string tokenSigningKey = Dts.Variables["$Package::JWTKey"] == null ? null : Dts.Variables["$Package::JWTKey"].Value.ToString();
+            string tokenSigningKey = Dts.Variables.Contains("$Package::JWTKey") ? Dts.Variables["$Package::JWTKey"].GetSensitiveValue().ToString() : null;
             FeatureToggles[] featureToggles = GetFeatureToggles(wUrl, tokenSigningKey);
             foreach (FeatureToggles featureToggle in featureToggles)
             {
